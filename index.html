@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
-<title>摄影大师灵感画廊 · 中画幅与经典胶片精选清单</title>
-<meta name="description" content="精选 10 位日本中画幅、生活写真与世界经典胶片摄影大师作品集与灵感清单：滨田英明、川内伦子、上田义彦、奥山由之、植田正治、索尔·雷特、何藩等 1,572 幅高清原作。">
+<title>摄影大师灵感画廊 · 中画幅与世界经典大师精选总库</title>
+<meta name="description" content="精选 13 位世界殿堂级摄影大师作品集与灵感清单：安妮·莱博维茨、薇薇安·迈尔、蒂姆·沃克、何藩、杉本博司、植田正治、索尔·雷特、滨田英明、上田义彦、奥山由之等 2,000+ 幅官方高清原作。">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,28 +17,30 @@
   --bg-tertiary: #e8e2d5;
   --card-bg: #ffffff;
   --card-hover: #ffffff;
-  --card-border: rgba(0, 0, 0, 0.08);
-  --card-border-strong: rgba(0, 0, 0, 0.16);
-  --card-border-gold: rgba(180, 83, 9, 0.35);
+  --card-border: rgba(32, 29, 23, 0.08);
+  --card-border-strong: rgba(32, 29, 23, 0.16);
   
-  --text-primary: #18181b;
+  --text-primary: #181614;
   --text-secondary: #4b5563;
   --text-muted: #6b7280;
-  --text-gold: #b45309;
   
-  --accent-gold: #b45309;
-  --accent-gold-bg: rgba(180, 83, 9, 0.08);
+  /* 官网统一灵魂主色调：克莱因蓝 (Klein Blue) */
+  --accent-blue: #002FA7;
+  --text-blue: #002FA7;
+  --accent-blue-bg: rgba(0, 47, 167, 0.08);
+  --card-border-blue: rgba(0, 47, 167, 0.28);
+  --shadow-blue-glow: 0 4px 16px rgba(0, 47, 167, 0.15);
   
   --font-serif: "Cinzel", "Newsreader", Georgia, "Noto Serif SC", serif;
   --font-body: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
   --font-mono: "Space Grotesk", SFMono-Regular, monospace;
   
-  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.05);
-  --shadow-md: 0 10px 25px -5px rgba(0, 0, 0, 0.06);
-  --shadow-lg: 0 20px 35px -5px rgba(0, 0, 0, 0.08);
+  --shadow-sm: 0 1px 3px rgba(32, 29, 23, 0.05);
+  --shadow-md: 0 10px 25px -5px rgba(32, 29, 23, 0.06);
+  --shadow-lg: 0 20px 35px -5px rgba(32, 29, 23, 0.08);
   
   --radius-sm: 6px;
-  --radius-md: 10px;
+  --radius-md: 8px;
   --radius-lg: 16px;
 }
 
@@ -50,15 +52,17 @@
   --card-hover: #1e2129;
   --card-border: rgba(255, 255, 255, 0.09);
   --card-border-strong: rgba(255, 255, 255, 0.18);
-  --card-border-gold: rgba(212, 175, 55, 0.45);
   
   --text-primary: #f4f4f5;
   --text-secondary: #9ca3af;
   --text-muted: #6b7280;
-  --text-gold: #eab308;
   
-  --accent-gold: #eab308;
-  --accent-gold-bg: rgba(234, 179, 8, 0.12);
+  /* 深色模式：晨光克莱因蓝，高对比纯净可读 */
+  --accent-blue: #2450D8;
+  --text-blue: #8FB0FF;
+  --accent-blue-bg: rgba(36, 80, 216, 0.16);
+  --card-border-blue: rgba(143, 176, 255, 0.35);
+  --shadow-blue-glow: 0 4px 20px rgba(36, 80, 216, 0.35);
   
   --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.4);
   --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.5);
@@ -116,22 +120,41 @@ body {
 .brand-mark {
   width: 34px;
   height: 34px;
-  background: linear-gradient(135deg, var(--accent-gold), #9a6700);
-  border-radius: var(--radius-sm);
+  background: var(--accent-blue);
+  border-radius: var(--radius-md);
   display: flex;
   align-items: center;
   justify-content: center;
-  font-family: var(--font-mono);
-  font-weight: 700;
-  font-size: 14px;
-  color: #fff;
+  font-family: var(--font-serif);
+  font-weight: 900;
+  font-size: 15px;
+  color: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 47, 167, 0.28);
+  transition: all 0.2s ease;
+}
+[data-theme="dark"] .brand-mark {
+  background: var(--accent-blue);
+  box-shadow: 0 2px 10px rgba(36, 80, 216, 0.4);
+}
+
+.brand-title-wrap {
+  display: flex;
+  flex-direction: column;
 }
 
 .brand-title {
   font-family: var(--font-serif);
-  font-size: 16px;
   font-weight: 700;
-  letter-spacing: 1px;
+  font-size: 16px;
+  letter-spacing: 0.5px;
+  line-height: 1.2;
+}
+
+.brand-sub {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--text-blue);
+  letter-spacing: 0.05em;
 }
 
 .header-actions {
@@ -150,20 +173,20 @@ body {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  font-size: 13px;
+  font-size: 12px;
   font-family: var(--font-mono);
   text-decoration: none;
   transition: all 0.2s ease;
 }
 .pill-btn:hover {
-  border-color: var(--accent-gold);
-  color: var(--accent-gold);
+  border-color: var(--accent-blue);
+  color: var(--accent-blue);
   transform: translateY(-1px);
 }
 
 /* ─── Hero ─── */
 .hero {
-  padding: 60px 0 40px;
+  padding: 56px 0 36px;
   text-align: center;
   border-bottom: 1px solid var(--card-border);
 }
@@ -173,142 +196,142 @@ body {
   align-items: center;
   gap: 6px;
   padding: 4px 14px;
-  background: var(--accent-gold-bg);
-  border: 1px solid var(--card-border-gold);
-  border-radius: 24px;
+  background: var(--accent-blue-bg);
+  border: 1px solid var(--card-border-blue);
+  border-radius: 20px;
   font-family: var(--font-mono);
   font-size: 11px;
-  color: var(--text-gold);
+  color: var(--text-blue);
   text-transform: uppercase;
+  letter-spacing: 0.08em;
   margin-bottom: 16px;
   font-weight: 700;
 }
 
 .hero-title {
   font-family: var(--font-serif);
-  font-size: clamp(32px, 5vw, 52px);
+  font-size: clamp(32px, 5.2vw, 56px);
   font-weight: 900;
-  letter-spacing: 2px;
-  line-height: 1.15;
+  letter-spacing: 1.5px;
   margin-bottom: 14px;
+  line-height: 1.15;
 }
 
-.hero-sub {
-  font-size: clamp(15px, 2vw, 17px);
-  color: var(--text-secondary);
-  max-width: 640px;
+.hero-lead {
+  max-width: 760px;
   margin: 0 auto 28px;
-  line-height: 1.6;
+  font-size: clamp(14px, 1.8vw, 16px);
+  color: var(--text-secondary);
+  line-height: 1.8;
+  font-style: italic;
+  background: var(--bg-secondary);
+  padding: 16px 24px;
+  border-radius: var(--radius-md);
+  border-left: 3px solid var(--accent-blue);
 }
 
-.hero-stats-bar {
+.hero-stats {
   display: flex;
   justify-content: center;
   flex-wrap: wrap;
-  gap: 10px;
+  gap: 16px;
+  margin-top: 10px;
 }
 
 .stat-pill {
   background: var(--bg-secondary);
   border: 1px solid var(--card-border);
-  padding: 6px 14px;
-  border-radius: 6px;
+  padding: 6px 16px;
+  border-radius: 8px;
   font-size: 12px;
   font-family: var(--font-mono);
   color: var(--text-secondary);
 }
 .stat-pill strong {
   color: var(--text-primary);
+  font-size: 13px;
 }
 
-/* ─── Controls HUD Bar ─── */
-.controls-hud {
+/* ─── Controls Bar ─── */
+.controls-bar-wrap {
   position: sticky;
   top: 64px;
   z-index: 90;
   background: rgba(251, 249, 245, 0.95);
   backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--card-border);
-  padding: 12px 0;
+  padding: 14px 0;
 }
-[data-theme="dark"] .controls-hud {
+[data-theme="dark"] .controls-bar-wrap {
   background: rgba(15, 16, 19, 0.95);
 }
 
 .controls-inner {
   display: flex;
-  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 14px;
-}
-
-.search-box {
-  position: relative;
-  flex: 1;
-  min-width: 240px;
-  max-width: 360px;
-}
-.search-input {
-  width: 100%;
-  background: var(--bg-secondary);
-  border: 1px solid var(--card-border-strong);
-  color: var(--text-primary);
-  padding: 8px 14px 8px 34px;
-  border-radius: 20px;
-  font-size: 13px;
-  outline: none;
-  font-family: var(--font-body);
-  transition: all 0.2s;
-}
-.search-input:focus {
-  border-color: var(--accent-gold);
-  background: var(--card-bg);
-  box-shadow: 0 0 12px rgba(180, 83, 9, 0.15);
-}
-.search-icon {
-  position: absolute;
-  left: 12px;
-  top: 50%;
-  transform: translateY(-50%);
-  font-size: 13px;
-  color: var(--text-muted);
+  flex-wrap: wrap;
 }
 
 .filter-pills {
   display: flex;
   gap: 6px;
   overflow-x: auto;
-  scrollbar-width: none;
+  padding: 2px 0;
 }
-.filter-pills::-webkit-scrollbar { display: none; }
 
 .filter-pill {
-  background: transparent;
-  border: 1px solid transparent;
+  background: var(--bg-secondary);
+  border: 1px solid var(--card-border);
   color: var(--text-secondary);
-  padding: 6px 14px;
-  border-radius: 20px;
-  font-size: 13px;
-  font-weight: 600;
+  padding: 5px 14px;
+  border-radius: 16px;
+  font-size: 12px;
+  font-family: var(--font-mono);
   cursor: pointer;
   white-space: nowrap;
-  transition: all 0.2s;
+  transition: all 0.2s ease;
 }
-.filter-pill:hover {
-  background: var(--bg-secondary);
-  color: var(--text-primary);
-}
-.filter-pill.active {
-  background: var(--accent-gold);
-  color: #fff;
-  font-weight: 700;
-}
-[data-theme="dark"] .filter-pill.active {
-  color: #000;
+.filter-pill:hover, .filter-pill.active {
+  background: var(--accent-blue);
+  color: #ffffff;
+  border-color: var(--accent-blue);
 }
 
-.view-toggles {
+.search-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.search-input {
+  background: var(--bg-secondary);
+  border: 1px solid var(--card-border-strong);
+  border-radius: 20px;
+  padding: 6px 14px 6px 32px;
+  font-size: 12px;
+  font-family: var(--font-body);
+  color: var(--text-primary);
+  width: 190px;
+  transition: all 0.2s;
+}
+.search-input:focus {
+  outline: none;
+  border-color: var(--accent-blue);
+  width: 230px;
+  box-shadow: 0 0 0 2px var(--accent-blue-bg);
+}
+
+.search-icon {
+  position: absolute;
+  left: 11px;
+  font-size: 12px;
+  color: var(--text-muted);
+  pointer-events: none;
+}
+
+.view-mode-group {
   display: flex;
   gap: 4px;
   background: var(--bg-secondary);
@@ -316,67 +339,66 @@ body {
   border-radius: 8px;
   border: 1px solid var(--card-border);
 }
-.view-toggle-btn {
+
+.view-btn {
   background: transparent;
   border: none;
-  padding: 4px 10px;
+  padding: 5px 12px;
   border-radius: 6px;
   font-size: 12px;
   cursor: pointer;
   color: var(--text-secondary);
   font-weight: 600;
+  transition: all 0.2s;
 }
-.view-toggle-btn.active {
+.view-btn.active {
   background: var(--card-bg);
-  color: var(--text-gold);
+  color: var(--text-blue);
   box-shadow: var(--shadow-sm);
 }
 
-/* ─── Masters Container & List View ─── */
-.masters-main {
-  padding: 32px 0 80px;
-}
-
-/* Mode 1: List View (清单模式 · 默认) */
-.list-layout {
+/* ─── List Layout ─── */
+.masters-list {
+  padding: 32px 0 60px;
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: 14px;
+}
+.masters-list.hidden {
+  display: none;
 }
 
 .master-list-item {
   background: var(--card-bg);
   border: 1px solid var(--card-border);
   border-radius: var(--radius-md);
-  padding: 20px 24px;
+  padding: 18px 22px;
   display: grid;
-  grid-template-columns: 80px 1.5fr 2fr 120px 140px;
+  grid-template-columns: 80px 200px 1fr 140px 110px;
   align-items: center;
-  gap: 20px;
-  box-shadow: var(--shadow-sm);
-  transition: all 0.25s ease;
+  gap: 18px;
   text-decoration: none;
   color: inherit;
+  transition: all 0.25s ease;
+  box-shadow: var(--shadow-sm);
 }
 .master-list-item:hover {
-  border-color: var(--card-border-gold);
+  border-color: var(--accent-blue);
   transform: translateY(-2px);
-  box-shadow: var(--shadow-md);
+  box-shadow: var(--shadow-blue-glow);
 }
 
 .item-num {
   font-family: var(--font-mono);
-  font-size: 16px;
+  font-size: 14px;
   font-weight: 700;
-  color: var(--text-gold);
+  color: var(--text-blue);
   display: flex;
-  flex-direction: column;
-  line-height: 1.2;
+  align-items: center;
+  gap: 8px;
 }
 .item-country {
-  font-size: 10px;
-  color: var(--text-muted);
-  font-weight: normal;
+  font-size: 13px;
 }
 
 .item-names {
@@ -384,78 +406,83 @@ body {
   flex-direction: column;
 }
 .item-name-zh {
-  font-size: 18px;
+  font-family: var(--font-serif);
+  font-size: 17px;
   font-weight: 700;
   color: var(--text-primary);
 }
 .item-name-en {
-  font-family: var(--font-serif);
-  font-size: 13px;
-  color: var(--text-secondary);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--text-muted);
+  margin-top: 2px;
 }
 
 .item-details {
   display: flex;
   flex-direction: column;
   gap: 4px;
+  min-width: 0;
 }
 .item-equip {
   font-family: var(--font-mono);
-  font-size: 12px;
-  color: var(--text-gold);
+  font-size: 11px;
+  color: var(--text-blue);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 .item-desc {
   font-size: 13px;
   color: var(--text-secondary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
   line-height: 1.5;
 }
 
 .item-count-badge {
-  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
   background: var(--bg-secondary);
   border: 1px solid var(--card-border);
-  padding: 8px 12px;
-  border-radius: 6px;
+  border-radius: 8px;
+  padding: 6px 12px;
   font-family: var(--font-mono);
-  font-size: 12px;
+  font-size: 11px;
   color: var(--text-secondary);
 }
 .item-count-badge strong {
+  font-size: 15px;
   color: var(--text-primary);
-  display: block;
-  font-size: 14px;
 }
 
 .item-action-btn {
-  background: var(--accent-gold-bg);
-  border: 1px solid var(--card-border-gold);
-  color: var(--text-gold);
-  padding: 10px 18px;
-  border-radius: 6px;
-  font-size: 13px;
+  background: var(--accent-blue);
+  color: #ffffff;
+  border-radius: 20px;
+  padding: 6px 14px;
+  font-size: 11px;
+  font-family: var(--font-mono);
   font-weight: 700;
   text-align: center;
   transition: all 0.2s;
 }
 .master-list-item:hover .item-action-btn {
-  background: var(--accent-gold);
-  color: #fff;
-}
-[data-theme="dark"] .master-list-item:hover .item-action-btn {
-  color: #000;
+  box-shadow: 0 4px 12px rgba(0, 47, 167, 0.35);
+  transform: scale(1.03);
 }
 
-/* Mode 2: Card View (大卡片网格模式) */
-.card-layout {
+/* ─── Card Layout ─── */
+.masters-cards {
+  padding: 32px 0 60px;
   display: none;
-  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
   gap: 24px;
 }
-.card-layout.active {
+.masters-cards.active {
   display: grid;
-}
-.list-layout.hidden {
-  display: none;
 }
 
 .master-card {
@@ -463,17 +490,17 @@ body {
   border: 1px solid var(--card-border);
   border-radius: var(--radius-md);
   overflow: hidden;
-  box-shadow: var(--shadow-sm);
   display: flex;
   flex-direction: column;
   text-decoration: none;
   color: inherit;
   transition: all 0.25s ease;
+  box-shadow: var(--shadow-sm);
 }
 .master-card:hover {
-  border-color: var(--card-border-gold);
-  transform: translateY(-4px);
-  box-shadow: var(--shadow-lg);
+  border-color: var(--accent-blue);
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-blue-glow);
 }
 
 .card-cover-wrap {
@@ -486,17 +513,17 @@ body {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  transition: transform 0.5s ease;
+  transition: transform 0.4s ease;
 }
 .master-card:hover .card-cover-img {
   transform: scale(1.04);
 }
 
 .card-content {
-  padding: 22px;
+  padding: 20px;
   display: flex;
   flex-direction: column;
-  flex: 1;
+  flex-grow: 1;
   justify-content: space-between;
 }
 
@@ -504,148 +531,212 @@ body {
   margin-bottom: 12px;
 }
 .card-title-zh {
-  font-size: 20px;
+  font-family: var(--font-serif);
+  font-size: 19px;
   font-weight: 700;
   color: var(--text-primary);
 }
 .card-title-en {
-  font-family: var(--font-serif);
-  font-size: 13px;
-  color: var(--text-secondary);
-  margin-bottom: 6px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--text-muted);
+  margin-top: 2px;
 }
 .card-meta-tag {
   display: inline-block;
+  font-size: 10px;
   font-family: var(--font-mono);
-  font-size: 11px;
-  color: var(--text-gold);
-  background: var(--accent-gold-bg);
+  color: var(--text-blue);
+  background: var(--accent-blue-bg);
+  border: 1px solid var(--card-border-blue);
   padding: 2px 8px;
   border-radius: 4px;
+  margin-top: 6px;
 }
 
 .card-quote {
   font-size: 13px;
   color: var(--text-secondary);
-  line-height: 1.7;
+  line-height: 1.6;
   font-style: italic;
-  margin: 12px 0 16px;
-  border-left: 2px solid var(--accent-gold);
+  margin-bottom: 16px;
+  border-left: 2px solid var(--accent-blue);
   padding-left: 10px;
 }
 
 .card-footer {
+  border-top: 1px solid var(--card-border);
+  padding-top: 12px;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding-top: 14px;
-  border-top: 1px solid var(--card-border);
-  font-size: 12px;
+  font-size: 11px;
   font-family: var(--font-mono);
 }
 
-/* ─── Responsive (Mobile First) ─── */
-@media (max-width: 860px) {
+/* ================= 全站定盘悬浮跳转按键 (FAB) 方案 A ================= */
+.fab-jump-btn {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  width: 42px;
+  height: 42px;
+  border-radius: 8px;
+  background: #FAF8F2;
+  color: var(--accent-blue);
+  border: 1px solid rgba(32, 29, 23, 0.08);
+  box-shadow: 0 2px 8px rgba(32, 29, 23, 0.035), 0 0 1px rgba(0, 47, 167, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 99;
+  opacity: 0;
+  transform: translateY(12px);
+  pointer-events: none;
+  transition: opacity 0.25s ease, transform 0.25s ease, background 0.2s ease, color 0.2s ease;
+}
+.fab-jump-btn.visible {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+.fab-jump-btn:hover {
+  background: var(--accent-blue);
+  color: #ffffff;
+  border-color: var(--accent-blue);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px rgba(0, 47, 167, 0.28);
+}
+[data-theme="dark"] .fab-jump-btn {
+  background: rgba(18, 22, 32, 0.88);
+  color: #8FB0FF;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.6), 0 0 12px rgba(36, 80, 216, 0.15);
+}
+[data-theme="dark"] .fab-jump-btn:hover {
+  background: #2450D8;
+  color: #ffffff;
+  border-color: #2450D8;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 20px rgba(36, 80, 216, 0.5);
+}
+
+@media (max-width: 900px) {
   .master-list-item {
-    grid-template-columns: 1fr;
-    gap: 12px;
-    padding: 16px;
-  }
-  .item-num {
-    flex-direction: row;
-    gap: 8px;
-    align-items: center;
-  }
-  .item-count-badge {
-    text-align: left;
-    display: inline-block;
+    grid-template-columns: 60px 160px 1fr 100px;
   }
   .item-action-btn {
-    width: 100%;
+    display: none;
   }
-  .hero-title { font-size: 28px; }
+}
+
+@media (max-width: 640px) {
+  .master-list-item {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .item-details {
+    margin-top: 4px;
+  }
+  .item-count-badge {
+    flex-direction: row;
+    gap: 8px;
+    width: fit-content;
+  }
+  .fab-jump-btn {
+    width: 40px;
+    height: 40px;
+    right: max(16px, env(safe-area-inset-right));
+    bottom: max(16px, calc(env(safe-area-inset-bottom) + 8px));
+  }
 }
 </style>
 </head>
 <body>
 
-<!-- ═══ TOP HEADER ═══ -->
 <header class="site-header">
   <div class="container header-inner">
-    <a href="#" class="brand-badge">
-      <div class="brand-mark">師</div>
-      <div>
-        <div class="brand-title">PHOTOGRAPHY MASTERS</div>
-        <div style="font-size:10px; color:var(--text-gold); font-family:var(--font-mono);">摄影大师灵感画廊 · 中画幅精选</div>
+    <a href="./index.html" class="brand-badge">
+      <div class="brand-mark">影</div>
+      <div class="brand-title-wrap">
+        <span class="brand-title">摄影大师灵感画廊</span>
+        <span class="brand-sub">MASTERS ARCHIVE · WORLDWIDE LEGENDS</span>
       </div>
     </a>
     
     <div class="header-actions">
+      <a href="https://github.com/gengyueworks/photography-masters-gallery" target="_blank" rel="noopener noreferrer" class="pill-btn">⭐ GitHub</a>
       <button class="pill-btn" onclick="toggleTheme()">🌓 主题</button>
-      <a href="https://gengyueworks.github.io/pentax67ii-manual/" class="pill-btn">📷 宾得 67II 说明书</a>
     </div>
   </div>
 </header>
 
-<!-- ═══ HERO SECTION ═══ -->
 <section class="hero">
   <div class="container">
-    <div class="hero-tag">CURATED MEDIUM FORMAT & FILM MASTERS ARCHIVE</div>
+    <div class="hero-tag">Curated 13 Photography Masters · 2,000+ Masterworks</div>
     <h1 class="hero-title">摄影大师灵感画廊</h1>
-    <p class="hero-sub">
-      中画幅与经典胶片摄影大师精选灵感清单 · 10 位大师 · 1572 幅高清馆藏原作
-    </p>
+    <div class="hero-lead">“好的摄影作品不仅是一张照片，它是大师看向世界时留下的呼吸与体温。在这里，你可以一站式沉浸浏览 13 位世界级宗师的生平特稿、实战绝技与殿堂级高清真迹。”</div>
     
-    <div class="hero-stats-bar">
-      <div class="stat-pill"><strong>精选收录</strong> 10 位世界级大师</div>
-      <div class="stat-pill"><strong>高画质作品</strong> 1572 幅已清洗原片</div>
-      <div class="stat-pill"><strong>核心流派</strong> 日本生活写真 · 中画幅6×7 · 经典彩色 · 东方光影</div>
+    <div class="hero-stats">
+      <div class="stat-pill"><strong>13 位</strong> 殿堂大师</div>
+      <div class="stat-pill"><strong>2,000+ 幅</strong> 官方高清真迹</div>
+      <div class="stat-pill"><strong>三位一体</strong> 特稿 · 教程 · 画廊</div>
+      <div class="stat-pill"><strong>克莱因蓝</strong> 官网定盘视觉规范</div>
     </div>
   </div>
 </section>
 
-<!-- ═══ CONTROLS HUD ═══ -->
-<div class="controls-hud">
+<div class="controls-bar-wrap">
   <div class="container controls-inner">
-    <div class="search-box">
-      <span class="search-icon">🔍</span>
-      <input type="text" class="search-input" id="searchInput" placeholder="搜索摄影师姓名、器材或代表作..." oninput="handleSearch()">
-    </div>
-    
-    <div class="filter-pills" id="filterPills">
-      <button class="filter-pill active" onclick="filterCategory('all')">全部大师 (10)</button>
+    <div class="filter-pills">
+      <button class="filter-pill active" onclick="filterCategory('all')">全部大师 (13)</button>
       <button class="filter-pill" onclick="filterCategory('japanese_life')">🇯🇵 日本生活与空气感 (5)</button>
-      <button class="filter-pill" onclick="filterCategory('color_film')">🌈 经典胶片色彩 (3)</button>
-      <button class="filter-pill" onclick="filterCategory('bw_geometry')">🖤 东方光影与黑白极简 (2)</button>
+      <button class="filter-pill" onclick="filterCategory('bw_geometry')">🏛️ 东方光影与黑白极简 (2)</button>
+      <button class="filter-pill" onclick="filterCategory('color_film')">🎞️ 经典胶片色彩 (3)</button>
+      <button class="filter-pill" onclick="filterCategory('portrait_celebrity')">👑 名利场与时代肖像 (1)</button>
+      <button class="filter-pill" onclick="filterCategory('fashion_theatre')">🎩 超现实造梦剧场 (1)</button>
+      <button class="filter-pill" onclick="filterCategory('street_documentary')">📸 街头抓拍与双反传奇 (1)</button>
     </div>
     
-    <div class="view-toggles">
-      <button class="view-toggle-btn active" id="btnListView" onclick="setViewMode('list')">📋 清单 (List)</button>
-      <button class="view-toggle-btn" id="btnCardView" onclick="setViewMode('card')">🔲 卡片 (Card)</button>
+    <div style="display:flex; align-items:center; gap:10px;">
+      <div class="search-box">
+        <span class="search-icon">🔍</span>
+        <input type="text" class="search-input" id="searchInput" placeholder="搜索大师、相机、风格..." oninput="handleSearch()">
+      </div>
+      
+      <div class="view-mode-group">
+        <button class="view-btn active" id="btnListView" onclick="setViewMode('list')">📋 清单</button>
+        <button class="view-btn" id="btnCardView" onclick="setViewMode('card')">🔲 卡片</button>
+      </div>
     </div>
   </div>
 </div>
 
-<!-- ═══ MAIN MASTERS CONTENT ═══ -->
-<main class="container masters-main">
-  <!-- View 1: List View (清单模式 · 默认) -->
-  <div class="list-layout" id="listContainer"></div>
-  
-  <!-- View 2: Card View (大卡片网格模式) -->
-  <div class="card-layout" id="cardContainer"></div>
+<main class="container">
+  <div class="masters-list" id="listContainer"></div>
+  <div class="masters-cards" id="cardContainer"></div>
 </main>
 
-<!-- ═══ SCRIPTS ═══ -->
+<!-- 全站定盘悬浮跳转按键 (FAB) 方案 A -->
+<button id="fabJumpBtn" class="fab-jump-btn" aria-label="页面跳转" onclick="handleFabClick()">
+  <svg id="fabSvgIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="12" y1="5" x2="12" y2="19"></line>
+    <polyline points="19 12 12 19 5 12"></polyline>
+  </svg>
+</button>
+
 <script>
-const MASTERS_DATA = [{"id": "hideaki-hamada", "dir_name": "hideaki-hamada", "name_zh": "滨田英明", "name_en": "Hideaki Hamada", "country": "🇯🇵 日本", "years": "1977–", "category": "japanese_life", "category_label": "日本生活与空气感", "equipment": "Pentax 67II · SMC 105mm F2.4 · 120 彩负", "masterpieces": "《晴与明 Haru & Mina》· 《Distances》· 《One Day Life》", "quote": "“我一直使用 Pentax 67II，是因为它能把光线与空气里看不见的温度，极其自然地留在底片上。”", "style_desc": "自然光侧逆光、高明度低饱和、透明感空气感、家庭日常与童年纯真", "tags": ["日常温柔", "家庭儿童", "空气感", "中画幅6×7"], "high_res_count": 198, "cover_image": "masters/hideaki-hamada/images/00b3faa327a70407a0db38c3d6143ef5.jpg", "gallery_url": "https://gengyueworks.github.io/hideaki-hamada-archive/"}, {"id": "rinko-kawauchi", "dir_name": "rinko-kawauchi", "name_zh": "川内伦子", "name_en": "Rinko Kawauchi", "country": "🇯🇵 日本", "years": "1972–", "category": "japanese_life", "category_label": "日本生活与空气感", "equipment": "Rolleiflex 2.8F · 6×6 中画幅 · 120 彩负", "masterpieces": "《花火》· 《翠玉》· 《照度 AILA》", "quote": "“我喜欢那些闪烁着微弱光芒、容易被人忽略的瞬间，那是生命在安静呼吸的声音。”", "style_desc": "微观生命、日常诗意、高光通透淡雅、正方形画幅、极度柔和的影调", "tags": ["微观诗意", "高光过曝", "木村伊兵卫赏", "正方形6×6"], "high_res_count": 77, "cover_image": "masters/rinko-kawauchi/images/0199564b77f2e22c409ce10eb7312fcc.jpg", "gallery_url": "https://gengyueworks.github.io/rinko-kawauchi-archive/"}, {"id": "yoshihiko-ueda", "dir_name": "yoshihiko-ueda", "name_zh": "上田义彦", "name_en": "Yoshihiko Ueda", "country": "🇯🇵 日本", "years": "1957–", "category": "japanese_life", "category_label": "日本生活与空气感", "equipment": "8×10 大画幅 / Pentax 67 · 120 胶片", "masterpieces": "三得利乌龙茶二十年全系列（孙菲菲/范冰冰/张震/茶山）· 《Quinault》原始森林 · 《Materia》", "quote": "“在深沉静谧的阴翳之中，自然的光线拥有最纯粹的尊严与生命力。”", "style_desc": "三得利乌龙茶东方美学神作、深沉古典影调、极度克制用光与自然呼吸", "tags": ["三得利乌龙茶", "深沉静谧", "东方禅意", "大画幅"], "high_res_count": 181, "cover_image": "masters/yoshihiko-ueda/images/Yoshihiko_Ueda_photography_01.png", "gallery_url": "https://gengyueworks.github.io/yoshihiko-ueda-archive/"}, {"id": "yoshiyuki-okuyama", "dir_name": "yoshiyuki-okuyama", "name_zh": "奥山由之", "name_en": "Yoshiyuki Okuyama", "country": "🇯🇵 日本", "years": "1991–", "category": "japanese_life", "category_label": "日本生活与空气感", "equipment": "35mm / 120 中画幅胶片机 · 彩色负片", "masterpieces": "《BACON ICE CREAM》 · 宝矿力水特青春海报 · 《POCARI SWEAT》", "quote": "“用胶片捕捉那些正在流逝的、不完美的、带着微弱晃动的青春瞬间。”", "style_desc": "青春晃动感、闪光灯与情绪抓拍、充满生命力的当代日本新世代胶片美学", "tags": ["新世代先锋", "宝矿力海报", "动感闪光", "青春纪实"], "high_res_count": 35, "cover_image": "masters/yoshiyuki-okuyama/images/Yoshiyuki_Okuyama_photography_01.jpg", "gallery_url": "https://gengyueworks.github.io/yoshiyuki-okuyama-archive/"}, {"id": "shoji-ueda", "dir_name": "shoji-ueda", "name_zh": "植田正治", "name_en": "Shoji Ueda", "country": "🇯🇵 日本", "years": "1913–2000", "category": "japanese_life", "category_label": "日本生活与空气感", "equipment": "Mamiya RB67 / Rolleiflex · 中画幅胶片", "masterpieces": "《沙丘剧场》· 《童历》· 《无声的记忆》", "quote": "“我是个在沙丘上摆弄玩具的乡下摄影师。摄影最有趣的，就是把日常变成超现实舞台。”", "style_desc": "鸟取沙丘超现实主义构图、极简地平线留白、黑白与典雅彩色摆拍", "tags": ["沙丘剧场", "超现实摆拍", "极简留白", "中画幅经典"], "high_res_count": 182, "cover_image": "masters/shoji-ueda/images/0109a6fbe4ed0ce1671faf9ede861b50.jpg", "gallery_url": "https://gengyueworks.github.io/shoji-ueda-archive/"}, {"id": "hiroshi-sugimoto", "dir_name": "hiroshi-sugimoto", "name_zh": "杉本博司", "name_en": "Hiroshi Sugimoto", "country": "🇯🇵 日本", "years": "1948–", "category": "bw_geometry", "category_label": "东方光影与黑白极简", "equipment": "8×10 大画幅座机 · 极度慢速长曝光", "masterpieces": "《海景 Seascapes》· 《剧场 Theaters》· 《放电场》", "quote": "“时间是一条看不见的河流，而长曝光让时间的流动凝结成一片纯净的虚无。”", "style_desc": "大画幅极度克制、水平对称、纯净黑白渐变、哲学沉思与永恒感", "tags": ["时间虚无", "极致海景", "哲学长曝光", "8×10大画幅"], "high_res_count": 150, "cover_image": "masters/hiroshi-sugimoto/images/00d151ee37b578098b2619707586b6e2.jpg", "gallery_url": "masters/hiroshi-sugimoto/index.html"}, {"id": "saul-leiter", "dir_name": "saul-leiter", "name_zh": "索尔·雷特", "name_en": "Saul Leiter", "country": "🇺🇸 美国", "years": "1923–2013", "category": "color_film", "category_label": "经典胶片色彩", "equipment": "Leica M · 柯达 Kodachrome 彩色反转片", "masterpieces": "《Early Color》· 《纽约街头雨雾》", "quote": "“我拍照不是为了出名，只是因为看见了雨天玻璃上的红色雨伞和雾气很美。”", "style_desc": "彩色街头先驱、雨雾玻璃倒影、抽象色块遮挡、油画般油润浓郁质感", "tags": ["彩色先驱", "雨雾纽约", "油画质感", "反转片Kodachrome"], "high_res_count": 206, "cover_image": "masters/saul-leiter/images/00c95461553f11efff9968586a4be300.png", "gallery_url": "https://gengyueworks.github.io/saul-leiter-archive/"}, {"id": "fan-ho", "dir_name": "fan-ho", "name_zh": "何藩", "name_en": "Fan Ho", "country": "🇭🇰 中国香港", "years": "1931–2016", "category": "bw_geometry", "category_label": "东方光影与黑白极简", "equipment": "Rolleiflex 双反 6×6 · 120 黑白胶片", "masterpieces": "《阴影 Shadows》· 《香港往昔》· 《日暮归途》", "quote": "“我一直在等待那一束穿透街巷的斜阳，等待一个人走入那道光的瞬间。”", "style_desc": "东方古典光影构图、戏剧性斜射光、浓烈几何剪影、市井人文温情", "tags": ["东方光影", "香港往昔", "几何斜阳", "双反Rolleiflex"], "high_res_count": 420, "cover_image": "masters/fan-ho/images/009390c0c7f375ba1cbcc8f3a4f8db61.jpg", "gallery_url": "masters/fan-ho/index.html"}, {"id": "william-eggleston", "dir_name": "William-Eggleston", "name_zh": "威廉·埃格尔斯顿", "name_en": "William Eggleston", "country": "🇺🇸 美国", "years": "1939–", "category": "color_film", "category_label": "经典胶片色彩", "equipment": "Leica / 6×7 中画幅 · 染印法（Dye-Transfer）", "masterpieces": "《红色天花板》· 《William Eggleston's Guide》", "quote": "“我和任何事物都在进行民主的平等凝视。平凡事物在色彩里拥有惊人的尊严。”", "style_desc": "彩色摄影之父、染印法浓郁色彩、低角度奇特构图、平凡之物的神性", "tags": ["彩色摄影之父", "染印法绝色", "民主凝视", "红色天花板"], "high_res_count": 98, "cover_image": "masters/william-eggleston/images/02a2d56973413260dfa650487fe954fc.jpg", "gallery_url": "masters/william-eggleston/index.html"}, {"id": "stephen-shore", "dir_name": "Stephen-Shore", "name_zh": "斯蒂芬·肖尔", "name_en": "Stephen Shore", "country": "🇺🇸 美国", "years": "1947–", "category": "color_film", "category_label": "经典胶片色彩", "equipment": "8×10 大画幅 / 120 中画幅 · 彩色负片", "masterpieces": "《不寻常的场所 Uncommon Places》· 《美国表象》", "quote": "“摄影是训练视觉注意力最精确的方式。看清楚眼前的一切，就是摄影的全部。”", "style_desc": "新地形摄影代表、大画幅平静客观叙事、美国日常景观色彩色彩平衡教科书", "tags": ["新地形摄影", "平静克制", "色彩平衡", "美国景观"], "high_res_count": 179, "cover_image": "masters/stephen-shore/images/0220fb676ba21e5516a5681753b1547a.jpg", "gallery_url": "masters/stephen-shore/index.html"}];
+const MASTERS_DATA = [{"id": "hideaki-hamada", "dir_name": "hideaki-hamada", "name_zh": "滨田英明", "name_en": "Hideaki Hamada", "country": "🇯🇵 日本", "years": "1977–", "category": "japanese_life", "category_label": "日本生活与空气感", "equipment": "Pentax 67II · SMC 105mm F2.4 · 120 彩负", "masterpieces": "《晴与明 Haru & Mina》· 《Distances》· 《One Day Life》", "quote": "“我一直使用 Pentax 67II，是因为它能把光线与空气里看不见的温度，极其自然地留在底片上。”", "style_desc": "自然光侧逆光、高明度低饱和、透明感空气感、家庭日常与童年纯真", "tags": ["日常温柔", "家庭儿童", "空气感", "中画幅6×7"], "high_res_count": 198, "cover_image": "masters/hideaki-hamada/images/00b3faa327a70407a0db38c3d6143ef5.jpg", "gallery_url": "https://gengyueworks.github.io/hideaki-hamada-archive/"}, {"id": "rinko-kawauchi", "dir_name": "rinko-kawauchi", "name_zh": "川内伦子", "name_en": "Rinko Kawauchi", "country": "🇯🇵 日本", "years": "1972–", "category": "japanese_life", "category_label": "日本生活与空气感", "equipment": "Rolleiflex 2.8F · 6×6 中画幅 · 120 彩负", "masterpieces": "《花火》· 《翠玉》· 《照度 AILA》", "quote": "“我喜欢那些闪烁着微弱光芒、容易被人忽略的瞬间，那是生命在安静呼吸的声音。”", "style_desc": "微观生命、日常诗意、高光通透淡雅、正方形画幅、极度柔和的影调", "tags": ["微观诗意", "高光过曝", "木村伊兵卫赏", "正方形6×6"], "high_res_count": 77, "cover_image": "masters/rinko-kawauchi/images/0199564b77f2e22c409ce10eb7312fcc.jpg", "gallery_url": "https://gengyueworks.github.io/rinko-kawauchi-archive/"}, {"id": "yoshihiko-ueda", "dir_name": "yoshihiko-ueda", "name_zh": "上田义彦", "name_en": "Yoshihiko Ueda", "country": "🇯🇵 日本", "years": "1957–", "category": "japanese_life", "category_label": "日本生活与空气感", "equipment": "8×10 大画幅 / Pentax 67 · 120 胶片", "masterpieces": "三得利乌龙茶二十年全系列（孙菲菲/范冰冰/张震/茶山）· 《Quinault》原始森林 · 《Materia》", "quote": "“在深沉静谧的阴翳之中，自然的光线拥有最纯粹的尊严与生命力。”", "style_desc": "三得利乌龙茶东方美学神作、深沉古典影调、极度克制用光与自然呼吸", "tags": ["三得利乌龙茶", "深沉静谧", "东方禅意", "大画幅"], "high_res_count": 181, "cover_image": "masters/yoshihiko-ueda/images/Yoshihiko_Ueda_photography_01.png", "gallery_url": "https://gengyueworks.github.io/yoshihiko-ueda-archive/"}, {"id": "yoshiyuki-okuyama", "dir_name": "yoshiyuki-okuyama", "name_zh": "奥山由之", "name_en": "Yoshiyuki Okuyama", "country": "🇯🇵 日本", "years": "1991–", "category": "japanese_life", "category_label": "日本生活与空气感", "equipment": "35mm / 120 中画幅胶片机 · 彩色负片", "masterpieces": "《BACON ICE CREAM》 · 宝矿力水特青春海报 · 《POCARI SWEAT》", "quote": "“用胶片捕捉那些正在流逝的、不完美的、带着微弱晃动的青春瞬间。”", "style_desc": "青春晃动感、闪光灯与情绪抓拍、充满生命力的当代日本新世代胶片美学", "tags": ["新世代先锋", "宝矿力海报", "动感闪光", "青春纪实"], "high_res_count": 35, "cover_image": "masters/yoshiyuki-okuyama/images/Yoshiyuki_Okuyama_photography_01.jpg", "gallery_url": "https://gengyueworks.github.io/yoshiyuki-okuyama-archive/"}, {"id": "shoji-ueda", "dir_name": "shoji-ueda", "name_zh": "植田正治", "name_en": "Shoji Ueda", "country": "🇯🇵 日本", "years": "1913–2000", "category": "japanese_life", "category_label": "日本生活与空气感", "equipment": "Mamiya RB67 / Rolleiflex · 中画幅胶片", "masterpieces": "《沙丘剧场》· 《童历》· 《无声的记忆》", "quote": "“我是个在沙丘上摆弄玩具的乡下摄影师。摄影最有趣的，就是把日常变成超现实舞台。”", "style_desc": "鸟取沙丘超现实主义构图、极简地平线留白、黑白与典雅彩色摆拍", "tags": ["沙丘剧场", "超现实摆拍", "极简留白", "中画幅经典"], "high_res_count": 182, "cover_image": "masters/shoji-ueda/images/0109a6fbe4ed0ce1671faf9ede861b50.jpg", "gallery_url": "https://gengyueworks.github.io/shoji-ueda-archive/"}, {"id": "hiroshi-sugimoto", "dir_name": "hiroshi-sugimoto", "name_zh": "杉本博司", "name_en": "Hiroshi Sugimoto", "country": "🇯🇵 日本", "years": "1948–", "category": "bw_geometry", "category_label": "东方光影与黑白极简", "equipment": "8×10 大画幅座机 · 极度慢速长曝光", "masterpieces": "《海景 Seascapes》· 《剧场 Theaters》· 《放电场》", "quote": "“时间是一条看不见的河流，而长曝光让时间的流动凝结成一片纯净的虚无。”", "style_desc": "大画幅极度克制、水平对称、纯净黑白渐变、哲学沉思与永恒感", "tags": ["时间虚无", "极致海景", "哲学长曝光", "8×10大画幅"], "high_res_count": 150, "cover_image": "masters/hiroshi-sugimoto/images/00d151ee37b578098b2619707586b6e2.jpg", "gallery_url": "https://gengyueworks.github.io/hiroshi-sugimoto-archive/"}, {"id": "saul-leiter", "dir_name": "saul-leiter", "name_zh": "索尔·雷特", "name_en": "Saul Leiter", "country": "🇺🇸 美国", "years": "1923–2013", "category": "color_film", "category_label": "经典胶片色彩", "equipment": "Leica M · 柯达 Kodachrome 彩色反转片", "masterpieces": "《Early Color》· 《纽约街头雨雾》", "quote": "“我拍照不是为了出名，只是因为看见了雨天玻璃上的红色雨伞和雾气很美。”", "style_desc": "彩色街头先驱、雨雾玻璃倒影、抽象色块遮挡、油画般油润浓郁质感", "tags": ["彩色先驱", "雨雾纽约", "油画质感", "反转片Kodachrome"], "high_res_count": 206, "cover_image": "masters/saul-leiter/images/00c95461553f11efff9968586a4be300.png", "gallery_url": "https://gengyueworks.github.io/saul-leiter-archive/"}, {"id": "fan-ho", "dir_name": "fan-ho", "name_zh": "何藩", "name_en": "Fan Ho", "country": "🇭🇰 中国香港", "years": "1931–2016", "category": "bw_geometry", "category_label": "东方光影与黑白极简", "equipment": "Rolleiflex 双反 6×6 · 120 黑白胶片", "masterpieces": "《阴影 Shadows》· 《香港往昔》· 《念香港人的旧》· 《香港肖像》", "quote": "“我一直在等待那一束穿透街巷的斜阳，等待一个人走入那道光的瞬间。”", "style_desc": "东方古典光影构图、戏剧性斜射光、浓烈几何剪影、市井人文温情", "tags": ["东方光影", "香港往昔", "几何斜阳", "双反Rolleiflex"], "high_res_count": 85, "cover_image": "masters/fan-ho/images/009390c0c7f375ba1cbcc8f3a4f8db61.jpg", "gallery_url": "https://gengyueworks.github.io/fan-ho-archive/"}, {"id": "william-eggleston", "dir_name": "William-Eggleston", "name_zh": "威廉·埃格尔斯顿", "name_en": "William Eggleston", "country": "🇺🇸 美国", "years": "1939–", "category": "color_film", "category_label": "经典胶片色彩", "equipment": "Leica / 6×7 中画幅 · 染印法（Dye-Transfer）", "masterpieces": "《红色天花板》· 《William Eggleston's Guide》", "quote": "“我和任何事物都在进行民主的平等凝视。平凡事物在色彩里拥有惊人的尊严。”", "style_desc": "彩色摄影之父、染印法浓郁色彩、低角度奇特构图、平凡之物的神性", "tags": ["彩色摄影之父", "染印法绝色", "民主凝视", "红色天花板"], "high_res_count": 98, "cover_image": "masters/william-eggleston/images/02a2d56973413260dfa650487fe954fc.jpg", "gallery_url": "masters/william-eggleston/index.html"}, {"id": "stephen-shore", "dir_name": "Stephen-Shore", "name_zh": "斯蒂芬·肖尔", "name_en": "Stephen Shore", "country": "🇺🇸 美国", "years": "1947–", "category": "color_film", "category_label": "经典胶片色彩", "equipment": "8×10 大画幅 / 120 中画幅 · 彩色负片", "masterpieces": "《不寻常的场所 Uncommon Places》· 《美国表象》", "quote": "“摄影是训练视觉注意力最精确的方式。看清楚眼前的一切，就是摄影的全部。”", "style_desc": "新地形摄影代表、大画幅平静客观叙事、美国日常景观色彩色彩平衡教科书", "tags": ["新地形摄影", "平静克制", "色彩平衡", "美国景观"], "high_res_count": 179, "cover_image": "masters/stephen-shore/images/0220fb676ba21e5516a5681753b1547a.jpg", "gallery_url": "masters/stephen-shore/index.html"}, {"id": "tim-walker", "dir_name": "tim-walker", "name_zh": "蒂姆·沃克", "name_en": "Tim Walker", "country": "🇬🇧 英国", "years": "1970–", "category": "fashion_theatre", "category_label": "超现实与先锋剧场", "equipment": "Pentax 67 / 大画幅座机 · 拒绝一切CGI的纯实体置景", "masterpieces": "《Wonderful Things》(V&A特展) · 《Pictures》· 巨型白天鹅与气球古堡", "quote": "“只要你能亲手把它做出来，摄影机就能把这份魔法永远留下来。电脑合成的梦是冰冷的，而手工造的梦带着木屑和人的体温。”", "style_desc": "英国时尚超现实主义造梦大师、洛可可粉彩与冷暖对撞、巨大实体装置置景", "tags": ["超现实造梦", "纯实体置景", "洛可可粉彩", "英国时尚大奖"], "high_res_count": 120, "cover_image": "https://raw.githubusercontent.com/gengyueworks/tim-walker-archive/main/images/tim_walker_fantasy_001.jpg", "gallery_url": "https://gengyueworks.github.io/tim-walker-archive/"}, {"id": "annie-leibovitz", "dir_name": "annie-leibovitz", "name_zh": "安妮·莱博维茨", "name_en": "Annie Leibovitz", "country": "🇺🇸 美国", "years": "1949–", "category": "portrait_celebrity", "category_label": "名利场与权力肖像", "equipment": "4×5 / 8×10 大画幅座机 · 哈苏中画幅 · 巨型八角柔光箱", "masterpieces": "《伊丽莎白二世女王》· 《列侬与洋子》· 《乌比牛奶浴》· 《名利场好莱坞群像》", "quote": "“我从不试图让被拍的人看起来完美无瑕。我只关心他们内心深处究竟在害怕什么，又在渴望什么。”", "style_desc": "名利场与滚石传奇肖像女王、伦勃朗戏剧化雕塑主光、撕碎名流假面直击脆弱灵魂", "tags": ["名利场女王", "时代人物肖像", "伦勃朗光影", "大片置顶"], "high_res_count": 100, "cover_image": "https://raw.githubusercontent.com/gengyueworks/annie-leibovitz-archive/main/images/annie_leibovitz_work_001.jpg", "gallery_url": "https://gengyueworks.github.io/annie-leibovitz-archive/"}, {"id": "vivian-maier", "dir_name": "vivian-maier", "name_zh": "薇薇安·迈尔", "name_en": "Vivian Maier", "country": "🇺🇸 美国", "years": "1926–2009", "category": "street_documentary", "category_label": "街头与人文纪实", "equipment": "Rolleiflex 双反 6×6 · 腰平取景 · 柯达黑白与彩色胶片", "masterpieces": "《纽约图书馆台阶珍珠女》· 《破碎镜中的自拍》· 《斜阳下的四位贵妇》", "quote": "“我们必须为其他人让路，这就像车轮一样，你上了车，走到底，其他人也有机会走到底，世上没有什么能永垂不朽。”", "style_desc": "二十世纪神秘街头保姆大师、腰平取景平视力量、绝世橱窗倒影自拍与人群孤岛", "tags": ["保姆传奇", "禄来双反", "绝世自拍", "街头孤岛"], "high_res_count": 98, "cover_image": "https://raw.githubusercontent.com/gengyueworks/vivian-maier-archive/main/images/vivian_maier_work_001.jpg", "gallery_url": "https://gengyueworks.github.io/vivian-maier-archive/"}];
+
 let currentCategory = 'all';
 let currentSearch = '';
 let currentView = 'list';
 
 function getFilteredData() {
   return MASTERS_DATA.filter(m => {
-    const matchCat = currentCategory === 'all' || m.category === currentCategory;
-    const q = currentSearch.toLowerCase().trim();
+    const matchCat = (currentCategory === 'all') || (m.category === currentCategory);
+    const q = currentSearch.trim().toLowerCase();
     const matchSearch = !q || 
       m.name_zh.toLowerCase().includes(q) || 
       m.name_en.toLowerCase().includes(q) || 
@@ -694,7 +785,7 @@ function render() {
         <span>高清收录</span>
       </div>
       <div class="item-action-btn">
-        浏览作品 ➔
+        直达独立站 ➔
       </div>
     `;
     listEl.appendChild(item);
@@ -705,7 +796,7 @@ function render() {
     card.href = m.gallery_url;
     card.innerHTML = `
       <div class="card-cover-wrap">
-        <img class="card-cover-img" src="${m.cover_image}" alt="${m.name_zh}" loading="lazy">
+        <img class="card-cover-img" src="${m.cover_image}" alt="${m.name_zh}" loading="lazy" onerror="this.src='https://via.placeholder.com/600x400/181614/ffffff?text=${encodeURIComponent(m.name_zh)}';">
       </div>
       <div class="card-content">
         <div class="card-header">
@@ -715,8 +806,8 @@ function render() {
         </div>
         <div class="card-quote">${m.quote}</div>
         <div class="card-footer">
-          <span style="color:var(--text-gold); font-weight:700;">${m.high_res_count} 幅高清原作</span>
-          <span style="color:var(--text-primary); font-weight:600;">进入画廊 ➔</span>
+          <span style="color:var(--text-blue); font-weight:700;">${m.high_res_count} 幅高清原作</span>
+          <span style="color:var(--text-primary); font-weight:600;">进入三位一体站 ➔</span>
         </div>
       </div>
     `;
@@ -759,10 +850,48 @@ function toggleTheme() {
   localStorage.setItem('masters_hub_theme', next);
 }
 
+/* ================= FAB 悬浮按键逻辑 ================= */
+let fabIsBottom = false;
+function updateFab() {
+  const fab = document.getElementById('fabJumpBtn');
+  const icon = document.getElementById('fabSvgIcon');
+  if (!fab || !icon) return;
+  
+  const scrollTop = window.scrollY || document.documentElement.scrollTop;
+  const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+  
+  if (scrollTop < 300) {
+    fab.classList.remove('visible');
+    return;
+  }
+  fab.classList.add('visible');
+  
+  if (scrollTop > docHeight / 2) {
+    fabIsBottom = true;
+    icon.innerHTML = '<line x1="12" y1="19" x2="12" y2="5"></line><polyline points="5 12 12 5 19 12"></polyline>';
+    fab.setAttribute('aria-label', '回到顶部');
+  } else {
+    fabIsBottom = false;
+    icon.innerHTML = '<line x1="12" y1="5" x2="12" y2="19"></line><polyline points="19 12 12 19 5 12"></polyline>';
+    fab.setAttribute('aria-label', '跳到底部');
+  }
+}
+
+function handleFabClick() {
+  if (fabIsBottom) {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  } else {
+    window.scrollTo({ top: document.documentElement.scrollHeight, behavior: 'smooth' });
+  }
+}
+
+window.addEventListener('scroll', updateFab, { passive: true });
+
 document.addEventListener('DOMContentLoaded', () => {
   const saved = localStorage.getItem('masters_hub_theme') || 'paper';
   document.documentElement.setAttribute('data-theme', saved);
   render();
+  updateFab();
 });
 </script>
 </body>

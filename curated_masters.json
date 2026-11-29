@@ -135,7 +135,7 @@
     ],
     "high_res_count": 150,
     "cover_image": "masters/hiroshi-sugimoto/images/00d151ee37b578098b2619707586b6e2.jpg",
-    "gallery_url": "masters/hiroshi-sugimoto/index.html"
+    "gallery_url": "https://gengyueworks.github.io/hiroshi-sugimoto-archive/"
   },
   {
     "id": "saul-leiter",
@@ -170,7 +170,7 @@
     "category": "bw_geometry",
     "category_label": "东方光影与黑白极简",
     "equipment": "Rolleiflex 双反 6×6 · 120 黑白胶片",
-    "masterpieces": "《阴影 Shadows》· 《香港往昔》· 《日暮归途》",
+    "masterpieces": "《阴影 Shadows》· 《香港往昔》· 《念香港人的旧》· 《香港肖像》",
     "quote": "“我一直在等待那一束穿透街巷的斜阳，等待一个人走入那道光的瞬间。”",
     "style_desc": "东方古典光影构图、戏剧性斜射光、浓烈几何剪影、市井人文温情",
     "tags": [
@@ -179,9 +179,9 @@
       "几何斜阳",
       "双反Rolleiflex"
     ],
-    "high_res_count": 420,
+    "high_res_count": 85,
     "cover_image": "masters/fan-ho/images/009390c0c7f375ba1cbcc8f3a4f8db61.jpg",
-    "gallery_url": "masters/fan-ho/index.html"
+    "gallery_url": "https://gengyueworks.github.io/fan-ho-archive/"
   },
   {
     "id": "william-eggleston",
@@ -228,5 +228,74 @@
     "high_res_count": 179,
     "cover_image": "masters/stephen-shore/images/0220fb676ba21e5516a5681753b1547a.jpg",
     "gallery_url": "masters/stephen-shore/index.html"
+  },
+  {
+    "id": "tim-walker",
+    "dir_name": "tim-walker",
+    "name_zh": "蒂姆·沃克",
+    "name_en": "Tim Walker",
+    "country": "🇬🇧 英国",
+    "years": "1970–",
+    "category": "fashion_theatre",
+    "category_label": "超现实与先锋剧场",
+    "equipment": "Pentax 67 / 大画幅座机 · 拒绝一切CGI的纯实体置景",
+    "masterpieces": "《Wonderful Things》(V&A特展) · 《Pictures》· 巨型白天鹅与气球古堡",
+    "quote": "“只要你能亲手把它做出来，摄影机就能把这份魔法永远留下来。电脑合成的梦是冰冷的，而手工造的梦带着木屑和人的体温。”",
+    "style_desc": "英国时尚超现实主义造梦大师、洛可可粉彩与冷暖对撞、巨大实体装置置景",
+    "tags": [
+      "超现实造梦",
+      "纯实体置景",
+      "洛可可粉彩",
+      "英国时尚大奖"
+    ],
+    "high_res_count": 120,
+    "cover_image": "https://raw.githubusercontent.com/gengyueworks/tim-walker-archive/main/images/tim_walker_fantasy_001.jpg",
+    "gallery_url": "https://gengyueworks.github.io/tim-walker-archive/"
+  },
+  {
+    "id": "annie-leibovitz",
+    "dir_name": "annie-leibovitz",
+    "name_zh": "安妮·莱博维茨",
+    "name_en": "Annie Leibovitz",
+    "country": "🇺🇸 美国",
+    "years": "1949–",
+    "category": "portrait_celebrity",
+    "category_label": "名利场与权力肖像",
+    "equipment": "4×5 / 8×10 大画幅座机 · 哈苏中画幅 · 巨型八角柔光箱",
+    "masterpieces": "《伊丽莎白二世女王》· 《列侬与洋子》· 《乌比牛奶浴》· 《名利场好莱坞群像》",
+    "quote": "“我从不试图让被拍的人看起来完美无瑕。我只关心他们内心深处究竟在害怕什么，又在渴望什么。”",
+    "style_desc": "名利场与滚石传奇肖像女王、伦勃朗戏剧化雕塑主光、撕碎名流假面直击脆弱灵魂",
+    "tags": [
+      "名利场女王",
+      "时代人物肖像",
+      "伦勃朗光影",
+      "大片置顶"
+    ],
+    "high_res_count": 100,
+    "cover_image": "https://raw.githubusercontent.com/gengyueworks/annie-leibovitz-archive/main/images/annie_leibovitz_work_001.jpg",
+    "gallery_url": "https://gengyueworks.github.io/annie-leibovitz-archive/"
+  },
+  {
+    "id": "vivian-maier",
+    "dir_name": "vivian-maier",
+    "name_zh": "薇薇安·迈尔",
+    "name_en": "Vivian Maier",
+    "country": "🇺🇸 美国",
+    "years": "1926–2009",
+    "category": "street_documentary",
+    "category_label": "街头与人文纪实",
+    "equipment": "Rolleiflex 双反 6×6 · 腰平取景 · 柯达黑白与彩色胶片",
+    "masterpieces": "《纽约图书馆台阶珍珠女》· 《破碎镜中的自拍》· 《斜阳下的四位贵妇》",
+    "quote": "“我们必须为其他人让路，这就像车轮一样，你上了车，走到底，其他人也有机会走到底，世上没有什么能永垂不朽。”",
+    "style_desc": "二十世纪神秘街头保姆大师、腰平取景平视力量、绝世橱窗倒影自拍与人群孤岛",
+    "tags": [
+      "保姆传奇",
+      "禄来双反",
+      "绝世自拍",
+      "街头孤岛"
+    ],
+    "high_res_count": 98,
+    "cover_image": "https://raw.githubusercontent.com/gengyueworks/vivian-maier-archive/main/images/vivian_maier_work_001.jpg",
+    "gallery_url": "https://gengyueworks.github.io/vivian-maier-archive/"
   }
 ]
