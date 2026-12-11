@@ -1,6 +1,6 @@
 # 摄影大师画廊 · 进度总览
 
-> 自动生成：`python3 scripts/generate_progress.py` ｜ 最近更新：2026-12-10
+> 自动生成：`python3 scripts/generate_progress.py` ｜ 最近更新：2026-12-11
 > 数据源：`curated_masters.json` + `masters/<dir>/images` 实际文件数
 
 ## 当前状态
